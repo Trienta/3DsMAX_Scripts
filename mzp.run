@@ -1,0 +1,9 @@
+name "TX to PNG Converter" version 1.0
+
+treeCopy TxToPngConverter\oiiotool to $userScripts\TxToPngConverter\oiiotool
+copy TxToPngConverter\tx_to_png_converter4.py to $userScripts\TxToPngConverter
+
+run install.ms
+drop install.ms
+
+clear temp on MAX exit
